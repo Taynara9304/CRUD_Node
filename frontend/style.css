@@ -1,0 +1,32 @@
+* {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.container {
+    width: 60vw;
+    margin: auto;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+input {
+    margin-bottom: 20px;
+    padding: 5px;
+}
+
+button {
+    width: 50%;
+    margin: auto;
+    padding: 10px;
+    background-color: #2f9e41;
+    color: white;
+    border: none;
+    border-radius: 15px;
+}
+
+img {
+    width: 50%;
+}
