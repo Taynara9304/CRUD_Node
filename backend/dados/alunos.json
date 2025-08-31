@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "nome": "Taynara",
+    "cpf": "1231231231",
+    "telefone": "1212312312",
+    "email": "123@gmail.com",
+    "matricula": "123123123"
+  },
+  {
+    "id": 2,
+    "nome": "Edivan",
+    "cpf": "456456456",
+    "telefone": "456456456",
+    "email": "456@gmail.com",
+    "matricula": "456456456"
+  }
+]
